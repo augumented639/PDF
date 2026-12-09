@@ -1,4 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { FileUploader } from './components/FileUploader';
@@ -370,6 +371,7 @@ export default function App() {
         onClose={() => setShowHowItWorks(false)}
         t={t}
       />
+      <Analytics />
     </div>
   );
 }
